@@ -4,10 +4,10 @@
   "description": "Secure Note-Taking & Task REST API built with Node.js, Express, TypeScript, and MongoDB Mongoose",
   "main": "dist/server.js",
   "scripts": {
-    "dev": "tsx watch src/server.ts",
-    "build": "tsc",
+    "dev": "node init && tsx watch src/server.ts",
+    "build": "node init && tsc",
     "postinstall": "tsc",
-    "start": "node dist/server.js",
+    "start": "node init && node dist/server.js",
     "verify-indexes": "tsx src/scripts/verifyIndexes.ts",
     "seed": "tsx src/scripts/seed.ts"
   },
@@ -23,6 +23,7 @@
     "express": "^4.19.2",
     "jsonwebtoken": "^9.0.2",
     "mongoose": "^8.5.1",
+    "node-fetch": "^3.3.2",
     "typescript": "^5.5.3"
   },
   "devDependencies": {
